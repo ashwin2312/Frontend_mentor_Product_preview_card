@@ -14,6 +14,11 @@ body{
     font-family: $secondary-font;
     color: $grey;
     background-color: $cream;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
 }
 
 .main{
@@ -69,6 +74,9 @@ body{
     border: none;
     font-weight: 700;
     font-size: 1em;
+}
+button{
+    border: none;
 }
 button:hover{
     background-color: $green-700;
